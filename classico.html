@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Interaction Designer</title>
+  <link rel="icon" href="/assets/logo.svg" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- cursor customizado -->
+  <div id="custom_cursor" class="custom_cursor">
+    <span class="cursor_text">View</span>
+    <svg class="cursor_arrow_up" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11 L11 3 M5 3 H11 V9" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+
+  <header class="header">
+    <div>
+      <div class="nav_container">
+        <div><img src="/assets/logo.svg" alt="Logo" class="nav_logo" /></div>
+        <nav class="navbar">
+          <a class="menu_voice" data-goto="about">About</a>
+          <a class="menu_voice" data-goto="projects">Projects</a>
+          <a id="contact_me" data-goto="contacts">Contact Me</a>
+        </nav>
+        <div class="work_link_group">
+          <div class="work_link"><a href="#" target="_blank" rel="noopener">Linkedin</a><svg class="arrow" viewBox="0 0 12 12"><path d="M1 11 L10.5 1.5 M3 1.5 H10.5 V9"/></svg></div>
+          <div class="work_link"><a href="#" target="_blank" rel="noopener">Resume</a><svg class="arrow" viewBox="0 0 12 12"><path d="M1 11 L10.5 1.5 M3 1.5 H10.5 V9"/></svg></div>
+        </div>
+      </div>
+      <div class="nav_mobile">
+        <img class="nav_logo" src="/assets/logo.svg" alt="Logo" />
+        <button class="burger" aria-label="Open menu"><span></span><span></span></button>
+        <div class="menu_mobile">
+          <button class="close" aria-label="Close menu">✕</button>
+          <nav>
+            <div class="menu_mobile_voice" data-goto="about">About</div><div class="menu_mobile_line"></div>
+            <div class="menu_mobile_voice" data-goto="projects">Projects</div><div class="menu_mobile_line"></div>
+            <div class="menu_mobile_voice" data-goto="contacts">Contact Me</div><div class="menu_mobile_line"></div>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <section class="info_header">
+      <div class="hello">
+        <svg class="hello_svg" viewBox="0 0 70 30" aria-label="hello">
+          <defs><clipPath id="helloClip"><rect class="hello_reveal" x="0" y="0" width="0" height="30"/></clipPath></defs>
+          <text x="35" y="21" text-anchor="middle" clip-path="url(#helloClip)">hello</text>
+        </svg>
+      </div>
+      <h1 class="info info_name">I'm <span>Your</span> <span>Name</span></h1>
+      <div class="job">
+        <div class="job_line"></div>
+        <span class="info">
+          <span class="interaction_container">
+            <span class="interaction_name">Interaction</span>&nbsp;
+            <svg class="sign" viewBox="0 0 500 200" preserveAspectRatio="none" aria-hidden="true">
+              <path class="draw" d="M300 56 C 160 50, 20 70, 16 100 C 12 135, 140 153, 262 152 C 390 151, 490 130, 488 98 C 486 62, 380 46, 250 50 C 200 52, 168 57, 152 62"/>
+            </svg>
+            <span class="real_work">
+              <svg class="brush_arrow" viewBox="0 0 160 120" aria-hidden="true">
+                <path class="draw" d="M150 104 C 104 106, 62 84, 16 16"/>
+                <path class="draw head" d="M22 56 L 12 11 L 52 30 Z"/>
+              </svg>
+              <span class="real_works">
+                <h2 class="split_text" data-delay="1.6" data-mdelay="0.8">UX/UI</h2>
+                <h2 class="split_text" data-delay="1.9" data-mdelay="1.1">Motion</h2>
+                <h2 class="split_text" data-delay="2.2" data-mdelay="1.5">Web...</h2>
+              </span>
+            </span>
+          </span>Designer
+        </span>
+      </div>
+      <span class="info info_city">Your City</span>
+    </section>
+
+    <section id="about" class="header_footer">
+      <div class="hf_line"></div>
+      <div class="hf_all_links">
+        <div class="hf_social">
+          <a href="#" aria-label="Instagram"><svg class="hf_social_icon" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="1.2" class="dot"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg class="hf_social_icon" viewBox="0 0 24 24"><path d="M14 3 V15.5 A3.8 3.8 0 1 1 10.2 11.7 M14 3 C14.5 6 16.5 7.8 19.5 8"/></svg></a>
+        </div>
+        <div class="work_link_group">
+          <div class="work_link"><a href="#" target="_blank" rel="noopener">Behance</a><svg class="arrow" viewBox="0 0 12 12"><path d="M1 11 L10.5 1.5 M3 1.5 H10.5 V9"/></svg></div>
+          <div class="work_link"><a href="mailto:you@example.com">Mail</a><svg class="arrow" viewBox="0 0 12 12"><path d="M1 11 L10.5 1.5 M3 1.5 H10.5 V9"/></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="circle" data-text="• GET IN TOUCH • BOOK A CALL" data-size="130">
+      <div class="circle_arrow" data-goto="contacts">
+        <svg viewBox="0 0 68 70" aria-hidden="true"><path d="M8 34 L58 12 L44 34 L58 56 Z" fill="#fff"/></svg>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about">
+      <div class="about_title">
+        <h2 class="section_title">About</h2>
+        <div class="memoji_wrap"><img class="memoji" src="/assets/avatar.svg" alt="Avatar" /></div>
+      </div>
+      <div class="detailed_information">
+        <div class="story">
+          <p class="story_first_paragraph">Hey, I'm Your Name, nice to meet you!<br />Born somewhere nice, now based in Your City.<br />I graduated in Interaction Design. This long name actually includes UX/UI Design, Motion Design, web and app development, video editing, 3D graphics, and social media. Replace this text with your own story: the studio you started, the projects you are proud of, the numbers that made you smile and what you are working on today.</p>
+          <p>Now, I'm a freelancer helping startups and companies to improve. If you want to learn more about me...</p>
+          <div class="lets">
+            <a id="chat" href="#contacts">let's have a chat.</a>
+            <svg class="chat_scribble" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true">
+              <path class="draw" d="M4 22 C 14 4, 18 30, 26 14 C 32 2, 36 30, 46 14 C 52 4, 58 30, 66 14 C 72 4, 78 30, 86 14 C 90 8, 94 18, 97 16"/>
+            </svg>
+          </div>
+        </div>
+        <div class="number_card left"><h4>+<span data-age="1998-11-17">28</span></h4><p>Years</p></div>
+        <div class="number_card right"><h4>+3K</h4><p>Coffees</p></div>
+        <div class="skills">
+          <div>
+            <h3>Skills</h3>
+            <div class="skill_group">
+              <div class="skill"><p>After Effects</p></div>
+              <div class="skill"><p>Figma</p></div>
+              <div class="skill"><p>Blender</p></div>
+              <div class="skill"><p>Next.js</p></div>
+              <div class="skill"><p>HTML/CSS</p></div>
+              <div class="skill"><p>DaVinci Resolve</p></div>
+              <div class="skill"><p>Suite Adobe</p></div>
+              <div class="skill"><p>Problem solving</p></div>
+              <div class="skill"><p>Team management</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="projects" class="line_section_divider"></div>
+
+    <section class="scroll-section-outer">
+      <div class="scroll-pin">
+        <h2 class="section_title scroll-title anim_cursor">Selected Works</h2>
+        <div class="scroll-section-inner">
+          <div class="scroll-section uno anim_cursor view">
+            <a class="selWork" href="#" data-images="/assets/work-1-b.svg,/assets/work-1-c.svg,/assets/work-1-d.svg">
+              <img src="/assets/work-1.svg" data-cover="/assets/work-1.svg" alt="Project cover" />
+              <h5>Project Recap 2024</h5>
+              <p>Motion graphics video to showcase a year of remarkable achievements.</p>
+              <div class="divider"></div>
+              <p class="cat">Motion Graphics</p>
+            </a>
+          </div>
+          <div class="scroll-section due anim_cursor view">
+            <a class="selWork" href="#" data-images="/assets/work-2-b.svg,/assets/work-2-c.svg,/assets/work-2-d.svg">
+              <img src="/assets/work-2.svg" data-cover="/assets/work-2.svg" alt="Project cover" />
+              <h5>Hydro Website</h5>
+              <p>Site made totally in next.js, three.js and gsap to make the most of what the company offers.</p>
+              <div class="divider"></div>
+              <p class="cat">Website</p>
+            </a>
+          </div>
+          <div class="scroll-section tre anim_cursor view">
+            <a class="selWork" href="#" data-images="/assets/work-3-b.svg,/assets/work-3-c.svg,/assets/work-3-d.svg">
+              <img src="/assets/work-3.svg" data-cover="/assets/work-3.svg" alt="Project cover" />
+              <h5>Award App</h5>
+              <p>An application created for the annual award ceremony of a cultural foundation.</p>
+              <div class="divider"></div>
+              <p class="cat">Application</p>
+            </a>
+          </div>
+          <div class="scroll-section quattro anim_cursor view">
+            <a class="selWork" href="#" data-images="/assets/work-4-b.svg,/assets/work-4-c.svg,/assets/work-4-d.svg">
+              <img src="/assets/work-4.svg" data-cover="/assets/work-4.svg" alt="Project cover" />
+              <h5>3D Features</h5>
+              <p>Fully rendered in 3D, these videos serve as a dynamic showcase, highlighting select features of the product.</p>
+              <div class="divider"></div>
+              <p class="cat">3D Video</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="archive" class="line_section_divider"></div>
+
+    <section>
+      <div class="archive_all">
+        <h2 class="section_title">Archive</h2>
+        <a class="view_all" href="#" target="_blank">View All</a>
+      </div>
+      <div class="archive">
+        <div class="preview">
+          <img class="work_preview" src="/assets/arch-1.svg" alt="" />
+          <h4>Agency Website</h4>
+          <p>Website for a marketing agency focused on digital strategy, content and AI systems.</p>
+        </div>
+        <div class="works_names anim_cursor go">
+          <a class="work_row" href="#" data-img="/assets/arch-1.svg" data-title="Agency Website" data-desc="Website for a marketing agency focused on digital strategy, content and AI systems."><div class="data"><p>2026</p><h5>Agency Website</h5></div><div class="skill_border"><p>Website</p></div></a>
+          <a class="work_row" href="#" data-img="/assets/arch-2.svg" data-title="Voice App" data-desc="On-device voice-to-text app. Speak and it types where your cursor is."><div class="data"><p>2026</p><h5>Voice App</h5></div><div class="skill_border"><p>Software</p></div></a>
+          <a class="work_row" href="#" data-img="/assets/arch-3.svg" data-title="Analytics" data-desc="Privacy-first web analytics platform, launch video and motion system."><div class="data"><p>2025</p><h5>Analytics</h5></div><div class="skill_border"><p>Motion Graphics</p></div></a>
+          <a class="work_row" href="#" data-img="/assets/arch-4.svg" data-title="Road Trip" data-desc="Travel planning app: research, flows and the whole interface."><div class="data"><p>2025</p><h5>Road Trip</h5></div><div class="skill_border"><p>UX/UI</p></div></a>
+          <a class="work_row" href="#" data-img="/assets/arch-5.svg" data-title="Tickets" data-desc="Ticketing platform for events, from wireframes to UI kit."><div class="data"><p>2024</p><h5>Tickets</h5></div><div class="skill_border"><p>UX/UI</p></div></a>
+          <a class="work_row" href="#" data-img="/assets/arch-6.svg" data-title="Pandas" data-desc="Animated explainer for a data product."><div class="data"><p>2024</p><h5>Pandas</h5></div><div class="skill_border"><p>Motion Graphics</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="line_section_divider"></div>
+
+    <section class="logos">
+      <div class="logo_slider"></div>
+      <div class="logo_slider"></div>
+    </section>
+
+    <div class="line_section_divider"></div>
+
+    <section id="contacts" class="contact">
+      <img class="video_call" src="/assets/video-call.svg" alt="Video call" />
+      <div class="cta">
+        <h5>That's It</h5>
+        <p>Feel free to schedule a call if you want to know more or drop me a line anytime via mail.</p>
+        <div class="buttons">
+          <div class="button_design"><a href="mailto:you@example.com">Send Email</a></div>
+          <a href="#" class="cal_com">Book a Call</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="line_section_divider"></div>
+  </main>
+
+  <footer>
+    <div class="footer">
+      <div><h2 class="section_title">Links</h2></div>
+      <div class="footer_col"><a href="#">Linkedin</a><a href="#">Instagram</a><a href="#">TikTok</a></div>
+      <div class="footer_col"><a href="#archive">Projects</a><a href="#about">About</a><a href="#projects">SelectedWorks</a></div>
+      <div class="footer_col"><a href="#">Websites</a><a href="#">Apps</a><a href="#">UX/UI</a><a href="#">Motion &amp; 3D</a><a href="#">AI</a></div>
+      <div class="footer_col"><a href="#">Resume</a><a href="#about">Coffees</a><a href="#about">Skills</a></div>
+    </div>
+    <div class="line_copyright"></div>
+    <span class="copyright">Made with ❤ by <a href="#"><span class="owner">Your Name</span></a></span>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

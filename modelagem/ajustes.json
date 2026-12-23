@@ -1,0 +1,46 @@
+{
+ "nina": {
+  "feicoes": {
+   "mouth/mouth-scale-vert-decr": 0.45,
+   "mouth/mouth-scale-horiz-decr": 0.1,
+   "mouth/mouth-upperlip-height-incr": 0,
+   "mouth/mouth-lowerlip-height-incr": 0
+  },
+  "estilo": {
+   "olho_z": 0.54,
+   "olho_x": 0.33
+  }
+ },
+ "maya": {
+  "feicoes": {
+   "mouth/mouth-scale-depth-decr": 0.35,
+   "mouth/mouth-scale-vert-decr": 0.4,
+   "mouth/mouth-upperlip-height-incr": 0
+  }
+ },
+ "helena": {
+  "feicoes": {
+   "mouth/mouth-scale-depth-decr": 0.3,
+   "mouth/mouth-scale-vert-decr": 0.3
+  },
+  "estilo": {
+   "mandibula": 0.0055
+  }
+ },
+ "julia": {
+  "feicoes": {
+   "mouth/mouth-scale-vert-decr": 0.4
+  }
+ },
+ "dora": {
+  "corpo": {
+   "neck/neck-scale-horiz-decr": 0.15,
+   "neck/measure-neck-height-incr": 0
+  }
+ },
+ "teo": {
+  "estilo": {
+   "mandibula": 0.0042
+  }
+ }
+}

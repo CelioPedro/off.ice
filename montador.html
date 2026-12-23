@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1c2b2a" />
+  <meta name="robots" content="noindex" />
+  <title>off.ice: montador de personagem</title>
+</head>
+<body>
+  <canvas id="palco" aria-label="Personagem em 3D. Arraste para girar."></canvas>
+  <header>
+    <h1>Montador</h1>
+    <a href="/">Voltar ao escritório</a>
+  </header>
+  <div id="quem"><label for="pessoa">Editando</label><select id="pessoa"></select></div>
+  <div id="acoes">
+    <button id="desfazer" disabled>Desfazer</button>
+    <button id="sortear">Sortear</button>
+  </div>
+  <main>
+    <div id="abas" role="tablist" aria-label="Partes do personagem"></div>
+    <div id="ajustes" role="tabpanel" tabindex="-1"></div>
+    <footer>
+      <p id="aviso" role="status"></p>
+      <button id="original">Voltar ao original</button>
+      <button id="salvar" class="forte">Salvar</button>
+    </footer>
+  </main>
+  <script type="module" src="/src/office/montador.js"></script>
+</body>
+</html>

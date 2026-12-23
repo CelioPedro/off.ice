@@ -1,0 +1,6 @@
+node_modules
+dist
+.reanimate
+public/pessoas
+__pycache__
+dados

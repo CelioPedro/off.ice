@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1c2b2a" />
+  <title>off.ice: escritório virtual</title>
+  <meta name="description" content="Escritório virtual em 3D onde pessoas e IAs trabalham juntas." />
+</head>
+<body>
+  <canvas id="cena" aria-hidden="true"></canvas>
+  <header>
+    <div id="marca"><h1>off.ice</h1><span>Demonstração</span></div>
+    <div id="acoes"><button id="servicos">Ver serviços</button><button id="quero" class="forte">Quero o meu</button></div>
+  </header>
+  <section id="boas-vindas" aria-labelledby="bv-titulo" hidden>
+    <p class="sobre">off.ice · agência digital</p>
+    <h2 id="bv-titulo" tabindex="-1">Veja a agência trabalhando</h2>
+    <p>Este é o nosso escritório, ao vivo. Pessoas e IAs cuidam de design, marketing e software, e cada projeto passa de setor em setor na sua frente.</p>
+    <div class="botoes"><button id="bv-passeio" class="forte">Fazer o passeio</button><button id="bv-explorar">Explorar sozinho</button></div>
+    <p class="nota-bv">Demonstração com equipe, clientes e projetos fictícios.</p>
+  </section>
+  <section id="guia" aria-labelledby="guia-titulo" hidden>
+    <p class="sobre"><span id="guia-passo"></span><button id="guia-sair">Sair do passeio</button></p>
+    <h2 id="guia-titulo" tabindex="-1"></h2>
+    <p id="guia-texto"></p>
+    <p id="guia-agora" class="agora-mini"><i class="luz"></i><span></span></p>
+    <div class="botoes" id="guia-botoes"></div>
+  </section>
+  <nav id="pontos" aria-label="Pontos da sala"></nav>
+  <nav id="marcos" aria-label="Lugares da cidade"></nav>
+  <div id="veu"><span></span></div>
+  <p id="agora"><i class="luz"></i><span>Abrindo o escritório</span></p>
+  <div id="comandos">
+    <button id="ir-passeio">Passeio</button>
+    <button id="ir-servicos">Serviços</button>
+    <button id="ir-sala">Reunião</button>
+    <button id="ir-cidade">Ver a cidade</button>
+    <button id="voltar" hidden>Ver tudo</button>
+    <button id="andamento">Projetos ao vivo</button>
+    <button id="alternar">Ocultar pontos</button>
+    <button id="pausa">Pausar</button>
+  </div>
+  <section id="cracha" aria-labelledby="cracha-titulo" hidden>
+    <p class="sobre">Sala 1 · Reunião</p>
+    <h2 id="cracha-titulo" tabindex="-1">Sua reunião vai começar</h2>
+    <p>A Lia já está na sala. Como podemos te chamar?</p>
+    <form id="cracha-form"><input id="cracha-nome" aria-label="Seu nome" autocomplete="given-name" maxlength="24" placeholder="Seu nome"><button class="forte" type="submit">Entrar na sala</button></form>
+    <p class="nota-bv">O nome fica só nesta visita. Reunião de demonstração.</p>
+  </section>
+  <nav id="lugares" aria-label="Lugares da sala"></nav>
+  <p id="dica-sala" hidden>Arraste para olhar em volta e toque nos círculos para andar</p>
+  <section id="conversa" aria-live="polite" hidden><p class="quem">Lia<span id="conversa-passo"></span></p><p id="conversa-fala"></p><div class="botoes" id="conversa-botoes"></div></section>
+  <button id="sair-sala" hidden>Sair da sala</button>
+  <aside id="painel" aria-labelledby="painel-titulo" hidden>
+    <button id="fechar" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
+    </button>
+    <h2 id="painel-titulo" tabindex="-1"></h2>
+    <p id="painel-cargo"></p>
+    <div id="painel-corpo"></div>
+  </aside>
+  <noscript>Este escritório virtual precisa de JavaScript para abrir.</noscript>
+  <script type="module" src="/src/office/main.js"></script>
+</body>
+</html>
